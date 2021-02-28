@@ -4,3 +4,4 @@
 - [Basic usage](#basic-usage)
   - [Creating nodes](#creating-nodes)
   - [Creating links](#creating-links)
+- [Advanced usage](#advanced-usage)
