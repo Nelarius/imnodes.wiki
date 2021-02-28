@@ -1,0 +1,6 @@
+**Table of contents**
+
+- [The Immediate mode API](#the-immediate-mode-api)
+- [Basic usage](#basic-usage)
+  - [Creating nodes](#creating-nodes)
+  - [Creating links](#creating-links)
