@@ -17,6 +17,33 @@ More advanced user-interactions are available, if desired, requiring `imnodes` t
 
 # Basic usage
 
+## Initialization
+
+Before anything can be done, the library must be initialized. This can be done at the same as `ImGui` initialization.
+
+```cpp
+ImGui::CreateContext();
+imnodes::CreateContext();
+
+// and finally, elsewhere in the code
+imnodes::DestroyContext();
+ImGui::DestroyContext();
+```
+
+We're ready to create a node editor canvas. The node editor must be instantiated within a window, just like any other `ImGui` widget.
+
+```cpp
+ImGui::Begin("node editor");
+
+imnodes::BeginNodeEditor();
+
+// the nodes will go here
+
+imnodes::EndNodeEditor();
+
+ImGui::End();
+```
+
 ## Creating nodes
 
 ## Creating links
